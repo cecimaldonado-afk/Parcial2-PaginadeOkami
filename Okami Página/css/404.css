@@ -7,25 +7,65 @@ body {
 
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
+    
 
     margin: 0;
 }
 .contenedor {
-    background-color: rgb(239, 220, 202);
-    width: 100%;
+    background-color: rgb(239, 220, 202, 0.7);
+    width: 98.5%;
     border-radius: 15px;
-    min-height: auto;
     margin-top: 10px;
     margin: 10px;
-
-    padding: 25px;
+    display: grid;
+     grid-template-columns: 1fr 1fr;
+gap: 20px;
+    padding: 20px;
 
     font-size: 16px;
     line-height: 1.8;
 }
+.contenedor-textos {
+    text-align: left;
+    margin-left: 20px;
+}
 .fila-titulos {
+  display: flex;
+  gap: 10px;
+  align-items: baseline; 
+}
+.ups {
+    font-size: 60px;
+}
+.texto-404 {
+    font-family: 'HIROMISAKE', sans-serif;
+    font-size: 150px;
+}
+.loba-contenedor {
     display: flex;
-  gap: 16px;
-  align-items: baseline;
+    justify-content: right;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    transform: translate(-30px, 60px);
+    
+}
+svg {
+    overflow: visible;
+}
+.boton-al-index {
+     display: block;
+    width: 200px;
+    padding: 12px 20px;
+    margin: 20px 0;
+    margin-left: 10px;
+
+    background-color: #ee005c;
+    color: white;
+
+    text-align: center;
+    text-decoration: none;
+
+    border-radius: 10px;
+    font-size: 18px;
 }

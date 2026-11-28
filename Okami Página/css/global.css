@@ -18,6 +18,14 @@ src: url(../fonts/Lora-VariableFont_wght.ttf);
 box-sizing : border-box;
 }
 
+@font-face {
+font-family: 'HIROMISAKE';
+src: url(../fonts/HIROMISAKE.ttf); 
+}
+*{
+box-sizing : border-box;
+}
+
 body {
      font-family: 'Lora', sans-serif;
 }
