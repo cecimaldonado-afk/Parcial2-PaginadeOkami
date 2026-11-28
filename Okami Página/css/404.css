@@ -24,3 +24,8 @@ body {
     font-size: 16px;
     line-height: 1.8;
 }
+.fila-titulos {
+    display: flex;
+  gap: 16px;
+  align-items: baseline;
+}
