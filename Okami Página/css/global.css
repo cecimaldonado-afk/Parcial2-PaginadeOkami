@@ -29,7 +29,9 @@ box-sizing : border-box;
 body {
      font-family: 'Lora', sans-serif;
 }
-
+main {
+    flex: 1;
+}
 .logo {
     font-family: 'Phoenix Gaming', sans-serif;
     text-decoration: none;

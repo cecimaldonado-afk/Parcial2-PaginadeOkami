@@ -1,0 +1,39 @@
+body {
+    background-image: url(../image/Fondo-con-opacidad-baja.webp);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    margin: 0;
+}
+.contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color:  rgb(239, 220, 202);
+    border-radius: 5px;
+    margin-top: 100px;
+    margin-bottom: 30px;
+}
+.contenedor h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.contenedor h2{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.contenedor p {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+.contenedor h3 {
+margin-top: 15px;
+    margin-bottom: 15px;
+}
+    
