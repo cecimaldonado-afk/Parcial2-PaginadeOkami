@@ -19,7 +19,7 @@
         </a>
     <div class="botones-superiores">
        <button class="buscar" title="Buscar">
-        <img src="../image/lupa.svg" alt="lupa" width="19" height="15">
+        <img class="lupa" src="../image/lupa.svg" alt="lupa" width="19" height="15">
         BUSCAR</button>
 
     <button title="Iniciar sesión">INICIAR SESIÓN</button>
@@ -30,12 +30,62 @@
     </div></header>
     
     <main>
-    <h1>Contacto</h1>    
-<p>Para contactarte con nuestro equipo por favor utilizá el formulario o los teléfonos que se indican a continuación. Uno de nuestros asesores te contestará a la brevedad.</p>
+        <div class="contenedor-contacto">
+<h1>Contacto</h1>    
+<p>Para contactarte con nuestro equipo por favor utilizá el formulario o el teléfono que se indican a continuación. Uno de nuestros asesores te contestará a la brevedad.</p>
+<h3>¿Preferís hablar directamente?</h3>
+<p class="detalle-contacto">
+<img class="iconos" src="../image/Telefono-llamada.svg" alt=""> (0353) 421-0000 | <img class="iconos" src="../image/Reloj.svg" alt=""> Lunes a Viernes de 9 a 18 hs.
+</p>
+        </div>
+
+        <div class="formulario-consulta">
+<h2>Consultanos</h2>
+
+      <form action="./confirmacion.html">
+
+        <div class="campo">
+<label for="nombre">Nombre</label>
+        <input type="text" name="nombre" id="nombre">
+        </div>
+
+        <div class="campo">
+            <label for="apellido">Apellido</label>
+        <input type="text" name="apellido" id="apellido">
+        </div>
+
+        <div class="campo">
+<label for="email">Email</label>
+        <input type="text" name="email" id="email">
+        </div>
+
+        <div class="campo">
+<label for="confirmar-email">Confirmar Email</label>
+        <input type="text" name="confirmar-email" id="confirmar-email">
+        </div>
+
+        <div class="campo">
+            <label for="prefijo">Prefijo</label>
+        <input type="text" name="prefijo" id="prefijo">
+        </div>
+
+        <div class="campo">
+            <label for="telefono">Teléfono</label>
+        <input type="text" name="telefono" id="telefono">
+        </div>
+
+        <div class="campo-ancho">
+<label for="motivo-de-consulta">Motivo de consulta</label>
+        <textarea name="motivo-de-consulta" id="motivo-de-consulta"></textarea>
+        </div>
         
+        <button type="submit">Enviar</button>
+      </form>  
+        </div>
+    
 </main>
     
-    
+     <a class="boton-home" href="./home.html">Volver al Home</a> 
     <footer>  <!-- Pie de página -->
         <div class="caja-pie">
             <p class="copyrigth">Copyright - Capcom Co., Ltd. 
