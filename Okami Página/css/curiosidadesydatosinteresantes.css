@@ -61,6 +61,7 @@ min-width: 53vh;
    background-color: black;
     color: white;
     border-radius: 15px;
+    padding: 10px;
 }
 .contenedor-der {
     display: grid;
