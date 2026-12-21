@@ -45,38 +45,38 @@
       <form action="./confirmacion.html">
 
         <div class="campo">
-<label for="nombre">Nombre</label>
-        <input type="text" name="nombre" id="nombre">
+<label for="nombre">Nombre (*)</label>
+        <input type="text" id="nombre" name="nombre" required>
         </div>
 
         <div class="campo">
-            <label for="apellido">Apellido</label>
-        <input type="text" name="apellido" id="apellido">
+            <label for="apellido">Apellido (*)</label>
+        <input type="text"  id="apellido" name="apellido" required>
         </div>
 
         <div class="campo">
-<label for="email">Email</label>
-        <input type="text" name="email" id="email">
+<label for="email">Email (*)</label>
+        <input type="text"  id="email" name="email" required>
         </div>
 
         <div class="campo">
-<label for="confirmar-email">Confirmar Email</label>
-        <input type="text" name="confirmar-email" id="confirmar-email">
+<label for="confirmar-email">Confirmar Email (*)</label>
+        <input type="text"  id="confirmar-email" name="confirmar-email" required>
         </div>
 
         <div class="campo">
             <label for="prefijo">Prefijo</label>
-        <input type="text" name="prefijo" id="prefijo">
+        <input type="text"  id="prefijo" name="prefijo" required>
         </div>
 
         <div class="campo">
-            <label for="telefono">Teléfono</label>
-        <input type="text" name="telefono" id="telefono">
+            <label for="telefono">Teléfono (*)</label>
+        <input type="text"  id="telefono" name="telefono" required>
         </div>
 
         <div class="campo-ancho">
-<label for="motivo-de-consulta">Motivo de consulta</label>
-        <textarea name="motivo-de-consulta" id="motivo-de-consulta"></textarea>
+<label for="motivo-de-consulta">Motivo de consulta (*)</label>
+        <textarea  id="motivo-de-consulta" name="motivo-de-consulta" required></textarea>
         </div>
         
         <button type="submit">Enviar</button>
