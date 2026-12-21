@@ -125,6 +125,7 @@ main {
     margin-top: px;
     margin: px;
     width: 100%;
+    color: white;
     
     display: flex;
     justify-content: space-between;
