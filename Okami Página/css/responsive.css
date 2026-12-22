@@ -1,0 +1,116 @@
+/* General (shift + Alt + A) */ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lora', sans-serif;
+
+    background-image: url(../image/Fondo-con-opacidad-baja.webp);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 0;
+}
+
+/* header y logo */
+
+.barra-superior {
+    background-color: #000000;
+    width: 100%;
+    min-height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 1px 20px;
+    gap: 15px;
+}
+
+.logo {
+    font-family: 'Phoenix Gaming', sans-serif;
+    text-decoration: none;
+    font-size: 2rem;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: white;
+}
+
+.logo .rosa {
+    color: #ee005c;
+}
+
+.botones-superiores {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.lupa {
+    vertical-align: middle;
+}
+
+.botones-superiores button {
+    padding: 8px 20px;
+
+    background-color: black;
+    border: 1px solid #ee005c;
+    border-radius: 5px;
+
+    justify-content: center;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: white;
+
+    cursor: pointer;
+}
+
+.botones-superiores .buscar {
+    width: 300px;
+    text-align: left;
+    padding-left: 15px;
+}
+
+.botones-superiores .crear-cuenta {
+    background-color: #ee005c;
+}
+
+.boton-contacto {
+    padding: 8px 20px;
+
+    background-color: white;
+    color: #ee005c;
+
+    border: 1px solid #ee005c;
+    border-radius: 5px;
+
+    justify-content: center;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+
+    cursor: pointer;
+}
