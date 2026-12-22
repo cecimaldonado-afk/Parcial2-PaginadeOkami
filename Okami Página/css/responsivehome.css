@@ -1,0 +1,175 @@
+body {
+    background-image: url("../image/Fondo-con-opacidad-baja.webp");
+    background-repeat: no-repeat;
+    background-position: center top;
+}
+/* TABLET */
+@media screen and (min-width: 767px) and (max-width: 1024px) {
+
+    /* HEADER */
+
+    .barra-superior {
+        height: auto;
+        min-height: 55px;
+        padding: 10px 15px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 1.7rem;
+    }
+
+    .botones-superiores {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 6px;
+    }
+
+    .botones-superiores .buscar {
+        width: 180px;
+    }
+
+    .botones-superiores button,
+    .boton-contacto {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+
+    /* CONTENIDO */
+
+    main {
+        width: 92%;
+    }
+
+
+    .boton-al-home {
+        font-size: 21px;
+    }
+
+
+  
+
+  
+    /* FOOTER */
+
+    .caja-pie {
+        padding: 15px;
+    }
+
+}
+
+
+/* CELULAR*/
+
+@media screen and (max-width: 767px) {
+
+    body {
+        background-attachment: scroll;
+    }
+
+
+    /* HEADER */
+
+    .barra-superior {
+        height: auto;
+        padding: 12px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+    }
+
+    .botones-superiores {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .botones-superiores .buscar {
+        width: 100%;
+        text-align: left;
+    }
+
+    .botones-superiores button,
+    .boton-contacto {
+        flex: 1 1 140px;
+        padding: 10px 8px;
+        font-size: 11px;
+        text-align: center;
+    }
+
+
+    /* CONTENIDO PRINCIPAL */
+
+    main {
+        width: 94%;
+    }
+
+    
+
+    .boton-al-home {
+        min-height: 48px;
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+
+   
+
+
+    /* FOOTER */
+
+    .caja-pie {
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+        padding: 18px 12px;
+        text-align: center;
+    }
+
+    .copyright {
+        text-align: center;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .redes {
+        justify-content: center;
+        gap: 18px;
+    }
+
+}
+
+
+/* CELULARES PEQUEÑOS */
+
+@media screen and (max-width: 400px) {
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .botones-superiores button,
+    .boton-contacto {
+        flex-basis: 100%;
+    }
+
+   
+    
+
+    .boton-al-home {
+        font-size: 16px;
+    }
+
+    .redes img {
+        width: 25px;
+        height: 25px;
+    }
+
+}
