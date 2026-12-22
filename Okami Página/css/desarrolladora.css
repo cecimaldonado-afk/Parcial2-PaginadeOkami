@@ -3,24 +3,39 @@ box-sizing : border-box;
 }
 
 body {
-    background-image: url("../image/Desarrolladora.webp");
-    background-size: 86%;
-    background-repeat: no-repeat;
-    background-position: left top;
+    
     background-color: #dfdedb;
 }
 .pagina-juego {
     display: grid;
-    grid-template-columns: 42% 60%;
-    width: 90%;
-    margin: 30px auto;
+    grid-template-columns: 43% 57%;
+    width: 100%;
+    margin: 0px auto;
+}
+/* CONTENIDO DE LA IZQUIERDA */
+
+.contenido-izq {
+    align-self: stretch;
+    margin: 0;
+    padding: 0;
+}
+
+
+.contenido-izq img{
+   
+   height: 100%;
+   width: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 
 /* CONTENIDO DE LA DERECHA */
 
-.contenido-superior {
+.contenido-der {
     grid-column: 2;
     padding: 20px;
+    margin-top: 30px;
+    margin-right: 25px;
 }
 
 
@@ -30,6 +45,7 @@ body {
     
     padding: 10px;
     margin: 0;
+    margin-left: 10px;
 }
 
 
@@ -73,7 +89,7 @@ color: rgb(230, 42, 42);
 
 .contenido-central h1 {
     margin: 20px 0 5px;
-     margin-bottom: 30px;
+     margin-bottom: 30px;   
 }
 
 
@@ -83,6 +99,8 @@ color: rgb(230, 42, 42);
     
     padding: 0px;
     margin: 0 0 15px 0;
+    
+    
 }
 
 
@@ -92,7 +110,9 @@ color: rgb(230, 42, 42);
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
-    margin-top: 37px;
+    margin-left: 18px;
+    margin-right: 18px;
+    margin-top: 50px;
 }
 
 .contenido-inferior h3 {
