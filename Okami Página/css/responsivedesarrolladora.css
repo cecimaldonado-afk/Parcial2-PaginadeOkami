@@ -42,7 +42,6 @@
         display: grid;
         grid-template-columns: 1fr;
         width: 92%;
-        margin: 20px auto;
         padding: 0;
         margin: 0;
         gap: 0;
@@ -73,15 +72,19 @@ object-position: center 20%;
         padding: 15px;
     }
 
-    .contenido-superior > p {
+    .contenido-superior p {
         padding: 10px;
         line-height: 1.6;
+        margin-left: 10px;
     }
 
     .contenido-central {
         grid-template-columns: 1fr 1fr;
         gap: 20px;
         align-items: center;
+        padding-left: 13px;
+        margin-left: 10px;
+        margin-right: 10px;
     }
 
     .contenido-central img {
@@ -91,7 +94,7 @@ object-position: center 20%;
 
     .titulo-principal h1 {
         line-height: 1.1;
-        margin-bottom: 12px;
+        margin-bottom: 20px;
     }
 
     .contenido-inferior {
@@ -100,6 +103,14 @@ object-position: center 20%;
         margin-top: 30px;
     }
 
+    .contenido-inferior h3 {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+    .contenido-inferior p {
+    margin-left: 10px;
+    margin-right: 10px;
+}
     body {
         background-size: 100%;
     }
@@ -171,6 +182,7 @@ object-position: center 20%;
 
     main {
         width: 94%;
+        margin: 0;
 
     }
 
@@ -183,9 +195,8 @@ object-position: center 20%;
     .pagina-juego {
         display: block;
         width: 94%;
-        margin: 15px auto;
-        padding: 0;
         margin: 0;
+        padding: 0;
         gap: 0;
     }
 
@@ -207,28 +218,37 @@ display: block;
 object-fit: cover;
 object-position: center 20%;
 }
+
 .contenido-der {
     grid-column: 1 / -1 ;
     grid-row: 2;
-    margin-right: 0;
+    width: 100%;
+    margin: 0;
+    padding-left: 20px;
+    padding-right: 20px;
     padding-inline: 20px;
     box-sizing: border-box;
 }
+
     .contenido-superior {
         padding: 10px;
+        margin: 0;
+        padding-left: 60px;
+        padding-right: 10px;
+        
     }
 
-    .contenido-superior > h2 {
+    .contenido-superior  h2 {
         font-size: 22px;
         text-align: center;
         padding: 10px 0;
     }
 
-    .contenido-superior > p {
+    .contenido-superior p {
         padding: 10px 0;
         font-size: 15px;
         line-height: 1.6;
-        text-align: justify;
+        box-sizing: border-box;
     }
 
     .contenido-central {
@@ -244,6 +264,7 @@ object-position: center 20%;
         height: 200px;
         margin: auto;
     }
+    
 .titulo-principal {
     text-align: center;
 }
@@ -277,6 +298,8 @@ object-position: center 20%;
         font-size: 15px;
         line-height: 1.5;
         text-align: center;
+          margin-left: 45px;
+          margin-right: 20px;
     }
 
     .contenido-inferior {
@@ -295,6 +318,8 @@ object-position: center 20%;
         font-size: 15px;
         line-height: 1.5;
         text-align: center;
+        margin-left: 45px;
+          margin-right: 20px;
     }
 
     .boton-home {
