@@ -1,116 +1,250 @@
-/* General (shift + Alt + A) */ 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+   /* VIDEO */
+ 
+
+/* TABLET */
+@media screen and (min-width: 767px) and (max-width: 1024px) {
+
+    /* HEADER */
+
+    .barra-superior {
+        height: auto;
+        min-height: 55px;
+        padding: 10px 15px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 1.7rem;
+    }
+
+    .botones-superiores {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 6px;
+    }
+
+    .botones-superiores .buscar {
+        width: 180px;
+    }
+
+    .botones-superiores button,
+    .boton-contacto {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+
+    /* CONTENIDO */
+
+    main {
+        width: 92%;
+    }
+
+    .okami {
+        height: 130px;
+    }
+
+    .imagen1,
+    .imagen2 {
+        height: 200px;
+    }
+
+    .caja-contenido {
+        width: 100%;
+        margin: 10px 0;
+        padding: 20px;
+        font-size: 15px;
+    }
+
+    .caja-section {
+        font-size: 22px;
+    }
+
+    .boton-al-home {
+        font-size: 21px;
+    }
+
+
+  
+
+  
+    /* FOOTER */
+
+    .caja-pie {
+        padding: 15px;
+    }
+
 }
 
-body {
-    font-family: 'Lora', sans-serif;
 
-    background-image: url(../image/Fondo-con-opacidad-baja.webp);
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    background-repeat: no-repeat;
+/* CELULAR*/
 
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
+@media screen and (max-width: 767px) {
+
+    body {
+        background-attachment: scroll;
+    }
+
+
+    /* HEADER */
+
+    .barra-superior {
+        height: auto;
+        padding: 12px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+    }
+
+    .botones-superiores {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .botones-superiores .buscar {
+        width: 100%;
+        text-align: left;
+    }
+
+    .botones-superiores button,
+    .boton-contacto {
+        flex: 1 1 140px;
+        padding: 10px 8px;
+        font-size: 11px;
+        text-align: center;
+    }
+
+
+    /* CONTENIDO PRINCIPAL */
+
+    main {
+        width: 94%;
+    }
+
+    .okami {
+        height: 100px;
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+
+    .imagen1,
+    .imagen2 {
+        height: 160px;
+        border-radius: 12px;
+    }
+
+    .caja-section {
+        min-height: 40px;
+        font-size: 19px;
+        border-radius: 8px;
+    }
+
+    .caja-contenido {
+        width: 100%;
+        margin: 10px 0;
+        padding: 16px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .boton-al-home {
+        min-height: 48px;
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+
+    /* VIDEO */
+
+    .video-trailer{
+     position: relative;
+  width: 100%;
+  padding-bottom: 56.25%; 
+  height: 0;
+  overflow: hidden;
+    }
+
+    .video-trailer iframe {
+      position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+    }
+
+
+    /* FOOTER */
+
+    .caja-pie {
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+        padding: 18px 12px;
+        text-align: center;
+    }
+
+    .copyright {
+        text-align: center;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .redes {
+        justify-content: center;
+        gap: 18px;
+    }
+
 }
 
-main {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
 
-    width: 90%;
-    max-width: 1400px;
-    margin: 0 auto;
-    gap: 0;
-}
+/* ==========================================
+   CELULARES PEQUEÑOS
+   Hasta 400px
+========================================== */
 
-/* header y logo */
+@media screen and (max-width: 400px) {
 
-.barra-superior {
-    background-color: #000000;
-    width: 100%;
-    min-height: 50px;
+    .logo {
+        font-size: 1.5rem;
+    }
 
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    .botones-superiores button,
+    .boton-contacto {
+        flex-basis: 100%;
+    }
 
-    padding: 1px 20px;
-    gap: 15px;
-}
+    .okami {
+        height: 80px;
+    }
 
-.logo {
-    font-family: 'Phoenix Gaming', sans-serif;
-    text-decoration: none;
-    font-size: 2rem;
-    white-space: nowrap;
-}
+    .imagen1,
+    .imagen2 {
+        height: 130px;
+    }
 
-.logo span {
-    color: white;
-}
+    .caja-contenido {
+        padding: 13px;
+        font-size: 13px;
+    }
 
-.logo .rosa {
-    color: #ee005c;
-}
+    .caja-section {
+        font-size: 17px;
+    }
 
-.botones-superiores {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-}
+    .boton-al-home {
+        font-size: 16px;
+    }
 
-.lupa {
-    vertical-align: middle;
-}
+    .redes img {
+        width: 25px;
+        height: 25px;
+    }
 
-.botones-superiores button {
-    padding: 8px 20px;
-
-    background-color: black;
-    border: 1px solid #ee005c;
-    border-radius: 5px;
-
-    justify-content: center;
-    font-size: 13px;
-    font-family: Arial, sans-serif;
-    font-weight: bold;
-    color: white;
-
-    cursor: pointer;
-}
-
-.botones-superiores .buscar {
-    width: 300px;
-    text-align: left;
-    padding-left: 15px;
-}
-
-.botones-superiores .crear-cuenta {
-    background-color: #ee005c;
-}
-
-.boton-contacto {
-    padding: 8px 20px;
-
-    background-color: white;
-    color: #ee005c;
-
-    border: 1px solid #ee005c;
-    border-radius: 5px;
-
-    justify-content: center;
-    font-size: 13px;
-    font-family: Arial, sans-serif;
-    font-weight: bold;
-    text-decoration: none;
-
-    cursor: pointer;
 }
