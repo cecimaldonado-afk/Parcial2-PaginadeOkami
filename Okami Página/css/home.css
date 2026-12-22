@@ -27,6 +27,7 @@ body {
     background-color: black;
     min-height: 100vh;
     width: 140%;
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
 }
