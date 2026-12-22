@@ -1,6 +1,5 @@
-   /* VIDEO */
- 
 
+ 
 /* TABLET */
 @media screen and (min-width: 767px) and (max-width: 1024px) {
 
@@ -204,10 +203,7 @@
 }
 
 
-/* ==========================================
-   CELULARES PEQUEÑOS
-   Hasta 400px
-========================================== */
+/* CELULARES PEQUEÑOS */
 
 @media screen and (max-width: 400px) {
 
