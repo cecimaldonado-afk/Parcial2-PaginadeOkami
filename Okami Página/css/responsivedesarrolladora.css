@@ -43,7 +43,30 @@
         grid-template-columns: 1fr;
         width: 92%;
         margin: 20px auto;
+        padding: 0;
+        margin: 0;
+        gap: 0;
     }
+.contenido-izq {
+    display: block; 
+    order: -1;
+    width: 100vw;
+    height: 90vh;
+    margin: 0;
+    padding: 0;
+   
+}
+.contenido-izq img {
+width: 100%;
+height: 100%;
+display: block;
+object-fit: cover;
+object-position: center 20%;
+}
+.contenido-der {
+    grid-column: 1 / -1 ;
+    grid-row: 2;
+}
 
     .contenido-superior {
         grid-column: 1;
@@ -161,8 +184,36 @@
         display: block;
         width: 94%;
         margin: 15px auto;
+        padding: 0;
+        margin: 0;
+        gap: 0;
     }
 
+.contenido-izq {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    width: 100vw;
+    height: 70vh;
+    overflow: hidden;
+    padding: 0;
+        margin: 0;
+       
+   
+}
+.contenido-izq img {
+width: 100%;
+height: 100%;
+display: block;
+object-fit: cover;
+object-position: center 20%;
+}
+.contenido-der {
+    grid-column: 1 / -1 ;
+    grid-row: 2;
+    margin-right: 0;
+    padding-inline: 20px;
+    box-sizing: border-box;
+}
     .contenido-superior {
         padding: 10px;
     }
@@ -193,21 +244,39 @@
         height: 200px;
         margin: auto;
     }
-
+.titulo-principal {
+    text-align: center;
+}
     .titulo-principal h1 {
         font-size: 27px;
-        line-height: 1.1;
+        line-height: 1.15;
         margin: 5px 0;
+        
+        
+    }
+    .titulo-principal h1:nth-child(2),
+    .titulo-principal h1:nth-child(3) {
+        display: inline;
     }
 
+    .titulo-principal .texto-rojo{
+        display: block;
+        font-size: 36px;
+        
+    }
+.titulo-principal h3 {
+    margin-top: 25px;
+}
     .contenido-central h3 {
         margin-top: 20px;
         font-size: 18px;
+        
     }
 
     .contenido-central p {
         font-size: 15px;
         line-height: 1.5;
+        text-align: center;
     }
 
     .contenido-inferior {
@@ -219,17 +288,20 @@
 
     .contenido-inferior h3 {
         font-size: 18px;
+        text-align: center;
     }
 
     .contenido-inferior p {
         font-size: 15px;
         line-height: 1.5;
+        text-align: center;
     }
 
     .boton-home {
         display: block;
         width: fit-content;
         margin: 20px auto;
+        object-position: center;
     }
 
     .barra-superior {
