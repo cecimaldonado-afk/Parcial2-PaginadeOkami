@@ -1,19 +1,5 @@
    /* VIDEO */
- .video-trailer{
-     position: relative;
-  width: 100%;
-  padding-bottom: 56.25%; 
-  height: 0;
-  overflow: hidden;
-    }
-
-    .video-trailer iframe {
-      position: absolute;
-  inset: 0;
-  width: 180%;
-  height: 200%;
-  border: 0;
-    }
+ 
 
 /* TABLET */
 @media screen and (min-width: 767px) and (max-width: 1024px) {
